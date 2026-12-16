@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
