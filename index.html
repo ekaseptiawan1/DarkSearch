@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="DarkSearch — mesin pencari independen.">
+  <title>DarkSearch</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="top-link" href="#about">Tentang</a>
+    <a class="top-link" href="#privacy">Privasi</a>
+  </header>
+
+  <main class="main">
+    <a class="brand" href="./" aria-label="DarkSearch beranda">
+      <span class="brand-dark">Dark</span><span class="brand-search">Search</span>
+    </a>
+    <p class="tagline">Temukan lebih banyak. Jelajahi dengan bebas.</p>
+
+    <form id="search-form" class="search-form" role="search">
+      <label class="sr-only" for="query">Kata kunci pencarian</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+      </svg>
+      <input id="query" name="q" type="search" placeholder="Cari informasi di internet..." autocomplete="off" spellcheck="false">
+      <button class="clear-button" id="clear-button" type="button" aria-label="Hapus pencarian" hidden>×</button>
+      <button class="icon-button" type="submit" aria-label="Cari">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"></path></svg>
+      </button>
+    </form>
+
+    <div class="actions">
+      <button class="action-button" type="submit" form="search-form">DarkSearch</button>
+      <button class="action-button secondary" id="surprise-button" type="button">Jelajahi</button>
+    </div>
+
+    <p class="status" id="status" role="status" aria-live="polite">Pencarian independen · Antarmuka versi awal</p>
+    <section class="results" id="results" aria-label="Hasil pencarian"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top" id="about">DarkSearch — mesin pencari independen</div>
+    <div class="footer-bottom" id="privacy">
+      <span>Dirancang untuk pencarian yang sederhana.</span>
+      <span>Privasi dan keamanan tetap penting.</span>
+    </div>
+  </footer>
+</body>
+</html>
